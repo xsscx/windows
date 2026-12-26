@@ -1,0 +1,1 @@
+ Get-PhysicalDisk | Sort-Object DeviceId | Format-Table DeviceId,FriendlyName,MediaType,BusType,HealthStatus,OperationalStatus,@{n='SizeGB';e={[math]::Round($_.Size/1GB,1)}},FirmwareVersion,Usage -AutoSize | Out-String -Width 250  
